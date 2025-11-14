@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Simon Says - Game Memori Warna</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🎮 Simon Says</h1>
+            <p class="subtitle">Ingat dan ulangi pola warna!</p>
+        </header>
+
+        <div class="game-info">
+            <div class="info-item">
+                <span class="label">Level:</span>
+                <span id="level" class="value">1</span>
+            </div>
+            <div class="info-item">
+                <span class="label">Skor:</span>
+                <span id="score" class="value">0</span>
+            </div>
+            <div class="info-item">
+                <span class="label">High Score:</span>
+                <span id="highScore" class="value">0</span>
+            </div>
+        </div>
+
+        <div class="game-board">
+            <div class="color-grid">
+                <button class="color-btn" id="btn-0" data-color="0" data-sound="261.63">
+                    <span class="color-label">Merah</span>
+                </button>
+                <button class="color-btn" id="btn-1" data-color="1" data-sound="329.63">
+                    <span class="color-label">Biru</span>
+                </button>
+                <button class="color-btn" id="btn-2" data-color="2" data-sound="392.00">
+                    <span class="color-label">Hijau</span>
+                </button>
+                <button class="color-btn" id="btn-3" data-color="3" data-sound="523.25">
+                    <span class="color-label">Kuning</span>
+                </button>
+            </div>
+            <div class="center-circle">
+                <div id="message" class="message">Tekan Start</div>
+            </div>
+        </div>
+
+        <div class="controls">
+            <button id="startBtn" class="btn btn-start">Start Game</button>
+            <button id="resetBtn" class="btn btn-reset">Reset</button>
+        </div>
+
+        <div class="instructions">
+            <h3>Cara Bermain:</h3>
+            <ul>
+                <li>Perhatikan urutan warna yang menyala</li>
+                <li>Ulangi urutan tersebut dengan menekan tombol</li>
+                <li>Setiap level menambah satu warna baru</li>
+                <li>Capai level 10 untuk menang!</li>
+            </ul>
+        </div>
+
+        <footer>
+            <p>Dibuat dengan ❤️ | © 2025</p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
